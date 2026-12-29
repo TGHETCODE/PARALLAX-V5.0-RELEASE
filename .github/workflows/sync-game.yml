@@ -1,8 +1,8 @@
 name: Sync game build
 
+# Manual fallback only. The automatic release now runs in parallax-5.0
+# (.github/workflows/release.yml) and commits index.html to this repository.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
